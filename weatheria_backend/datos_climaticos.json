@@ -1,0 +1,34 @@
+{
+    "observations": [
+        {
+            "stationID": "IPINAL37",
+            "obsTimeUtc": "2025-08-14T01:48:11Z",
+            "obsTimeLocal": "2025-08-13 20:48:11",
+            "neighborhood": "Pinal de Amoles",
+            "softwareType": null,
+            "country": "MX",
+            "solarRadiation": null,
+            "lon": -99.618233,
+            "realtimeFrequency": null,
+            "epoch": 1755136091,
+            "lat": 21.085623,
+            "uv": null,
+            "winddir": 68,
+            "humidity": 49,
+            "qcStatus": -1,
+            "metric": {
+                "temp": 22,
+                "heatIndex": 22,
+                "dewpt": 11,
+                "windChill": 22,
+                "windSpeed": 9,
+                "windGust": 9,
+                "pressure": 1011.85,
+                "precipRate": 0.0,
+                "precipTotal": 0.0,
+                "elev": 617
+            }
+        }
+    ],
+    "local_timestamp": "2025-08-13 19:48:16"
+}
